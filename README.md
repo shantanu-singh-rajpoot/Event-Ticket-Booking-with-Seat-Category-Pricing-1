@@ -36,3 +36,22 @@ Each category has its own pricing structure and ticket availability.
 
 
 Version 1.0 – Initial project structure and basic ticket booking functionality.
+
+## Version 1.1 Updates
+
+- Implemented category-specific pricing.
+- Added 10% VIP premium charge.
+- Added 20% student discount.
+- Added automatic convenience fee calculation.
+- Improved input validation.
+- Improved booking confirmation output.
+
+## Pricing Structure
+
+| Category | Pricing |
+
+| Regular | Base Price + Convenience Fee |
+| VIP | Base Price + 10% Premium Charge + Fee |
+| Student | Base Price - 20% Discount + Fee |
+
+Current Version: 1.1
