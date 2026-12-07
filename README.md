@@ -16,6 +16,14 @@ Each category has its own pricing structure and ticket availability.
 - Total tickets sold tracking.
 - Revenue summary.
 - Exception handling for invalid bookings and sold-out tickets.
+- Category-wise seat availability tracking.
+- Automatic seat availability updates after booking.
+- Venue capacity validation.
+- Total tickets sold tracking.
+- Category-wise booking statistics.
+- Total revenue calculation.
+- Improved input validation and exception handling.
+- Complete event sales summary.
 
 ## Technologies Used
 
@@ -33,6 +41,9 @@ Each category has its own pricing structure and ticket availability.
 - Static Data Members
 - Constant Data Members
 - Exception Handling
+- Runtime Polymorphism
+- Constructors
+- Virtual Destructors
 
 
 Version 1.0 – Initial project structure and basic ticket booking functionality.
@@ -54,4 +65,6 @@ Version 1.0 – Initial project structure and basic ticket booking functionality
 | VIP | Base Price + 10% Premium Charge + Fee |
 | Student | Base Price - 20% Discount + Fee |
 
-Current Version: 1.1
+## Project Status
+
+ Final implementation with category-specific pricing, seat availability management, venue capacity validation, exception handling, and revenue summary.
